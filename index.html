@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Board Aggregator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Job Board Aggregator</h1>
+<div class="header-buttons">
+  <button id="theme-toggle">🌙 Dark Mode</button>
+  <button id="logout-btn">Logout</button>
+  <a href="saved.html"><button>Saved Jobs</button></a>
+  <a href="applied.html"><button>Applied Jobs</button></a>
+</div>
+<input type="text" id="search" placeholder="Search jobs...">
+</header>
+
+<main>
+<section id="jobs-container"></section>
+</main>
+
+<!-- Apply Modal -->
+<div id="apply-modal" class="modal">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h2>Apply for Job</h2>
+    <p id="job-title"></p>
+    <input type="file" id="resume-upload">
+    <button id="submit-application">Submit Application</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
